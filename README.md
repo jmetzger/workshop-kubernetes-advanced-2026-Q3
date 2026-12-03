@@ -81,6 +81,7 @@
      * [Herausforderungen & Vorteile](istio/overview/03-herausforderungen-vorteile.md)
      * [Architektur & Komponenten von Istio](istio/overview/04-architektur-komponenten.md)
      * [Istio Proxy-Konzepte (Envoy als Sidecar)](istio/overview/07-istio-proxy-concepts-sidecar.md)
+     * [istio-csr, cert-manager und Sidecar-Proxies (Pilot): Zusammenspiel der Zertifikatsausstellung](istio/overview/10-istio-csr-cert-manager.md)
      * [Vergleich mit Linkerd, Cilium, Consul](istio/overview/05-vergleich-linkerd-cilium-consul.md)
 
   1. Service Mesh - Praktischer Aufbau im Cluster (Sidecar-Modus)
